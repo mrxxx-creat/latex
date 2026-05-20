@@ -1,0 +1,234 @@
+\documentclass[12pt,a4paper]{ctexart}   
+\usepackage[top=2.5cm,bottom=2.5cm,left=2.5cm,right=2.5cm]{geometry}   
+\usepackage{fancyhdr}   
+\usepackage{setspace}   
+\usepackage{amsmath,amssymb}   
+\usepackage{float}   
+\usepackage{listings}   
+\usepackage{xcolor}   
+\usepackage{enumitem}   
+  
+\renewcommand{\normalsize}{\zihao{-4}}   
+\setstretch{1.2}   
+\setlength{\parindent}{2em}   
+\setCJKmainfont{SimSun}[AutoFakeBold=3]   
+  
+\newCJKfontfamily\xingshu{xingshu.ttf}[Path=./, AutoFakeBold=3]
+  
+\setlength{\headheight}{72pt}      
+\setlength{\headsep}{10pt}        
+\addtolength{\topmargin}{-30pt}    
+  
+\ctexset{   
+    section = {   
+        format = \centering\bfseries\zihao{4},   
+        name = {,、},   
+        number = \chinese{section},   
+    },   
+    subsection = {   
+        format = \bfseries\zihao{-4},   
+    }   
+}   
+  
+\fancypagestyle{coverstyle}{   
+    \fancyhf{}   
+    \fancyhead[C]{%   
+        {\xingshu\color{red}\zihao{-1} 第十九届数学中国数学建模网络挑战赛} \\[0.15cm]   
+        {\zihao{5}\color{black}\hspace*{4.5\ccwd}地址：数学中国数学建模网络挑战赛组委会 \hfill 网址：www.tzmcm.cn} \\   
+        {\zihao{5}\color{black}\hspace*{4.5\ccwd}电话：0471-4969085 \hfill 邮编：010021 \hfill Email：service@tzmcm.cn}    
+    }   
+    \renewcommand{\headrulewidth}{0pt}   
+    \renewcommand{\headrule}{%   
+        \vspace{0.1cm}\textcolor{red}{\rule{\textwidth}{0.4pt}}   
+    }   
+}  
+  
+\begin{document}   
+  
+\thispagestyle{coverstyle}   
+\leavevmode\enlargethispage{3cm} 
+  
+\noindent  
+\begin{spacing}{1.0}
+{\bfseries\zihao{3}\centering 第十九届“认证杯”数学中国 \\[0.2em]   
+数学建模网络挑战赛\par}   
+\vspace{6pt}   
+{\bfseries\zihao{3}\centering 论文格式规范\par}   
+\end{spacing}
+\vspace{10pt}   
+  
+\newlength{\listbaseline}   
+\setlength{\listbaseline}{15pt}   
+\begin{itemize}[   
+    label=\textbullet,   
+    font=\normalfont\zihao{-4},   
+    itemsep=0pt,   
+    topsep=0pt,   
+    parsep=0pt,   
+    partopsep=0pt,   
+    before=\setlength{\baselineskip}{\listbaseline}\normalfont\zihao{-4},   
+    after=\vspace{0pt}   
+]   
+    \item 论文（答卷）用白色A4纸，上下左右各留出2.5厘米的页边距。   
+    \item 论文第一页为承诺书，具体内容和格式见本规范第二页，\textcolor{red}{该页由队员及教练员（如有）手写签字后生效}\textbf{(一定要注明参赛组别,挑战赛组委会将各组别分开评阅)}。   
+    \item 论文第二页为编号专用页，用于评委团评阅前后对论文进行编号，只需要参赛队填写参赛队号，其余内容不需要填写，具体内容和格式见本规范第三页。   
+    \item 论文题目和摘要写在论文第三页上，从第四页（若无英文摘要）开始是论文正文。   
+    \item 论文第一页为承诺书，论文第二页为编号专用页，用于评委团评阅前后对论文进行编号。\textcolor{red}{论文题目、关键词（模型、算法名称）和摘要}写在论文第三页上，第四页为英文摘要（选填），论文1—4页按组委会统一要求编排，具体内容见下文，从第五页开始是论文正文。论文从正文开始编写页码，页码必须位于每页页脚中部，用阿拉伯数字从“1”开始连续编号。   
+    \item \textcolor{red}{\textbf{论文必须有页眉，页眉标识参赛队号}}，例如队号为1101的队需标识：\\  
+          \textbf{参赛队号 \# 1101}   
+    \item 论文中不能有任何可能显示答题人身份的标志。   
+    \item 论文题目用三号黑体字、一级标题用四号黑体字，并居中。论文中其它汉字一律采用小四号黑色宋体字，行距用单倍行距。图，表需有标题，并且编号。核心公式要编号。   
+    \item 提请大家注意：摘要在整篇论文评阅中占有重要权重，请认真书写摘要\textcolor{red}{（注意篇幅不能超过一页）}。评委团评阅时将首先根据摘要和论文整体结构及概貌对论文优劣进行初步筛选。   
+    \item 引用别人的成果或其他公开的资料(包括网上查到的资料) 必须按照规定的参考文献的表述方式在正文引用处和参考文献中均明确列出。正文引用处用方括号标示参考文献的编号，如[1][3]等；引用书籍还必须指出页码。参考文献按正文中的引用次序列出，其中书籍的表述方式为：\\  
+          \hspace*{2em}[编号] 作者，书名，出版地：出版社，出版年。\\  
+          参考文献中期刊杂志论文的表述方式为：\\  
+          \hspace*{2em}[编号] 作者，论文名，杂志名，卷期号：起止页码，出版年。\\  
+          参考文献中网上资源的表述方式为：\\  
+          \hspace*{2em}[编号] 作者，资源标题，网址，访问时间（年月日）。   
+    \item 论文中使用到的程序源代码放在附录中给出。   
+    \item 本规范的最终解释权属于数学建模网络挑战赛组委会所有。   
+\end{itemize}   
+  
+\vspace{15pt}   
+\begin{flushright}  
+    \begin{tabular}{r}
+        \zihao{4}\bfseries 数学建模网络挑战赛组委会 \\  
+        \vspace{3pt}  
+        \zihao{4}\bfseries 2026年5月  
+    \end{tabular}
+    \hspace*{0.8cm} 
+\end{flushright}  
+\vspace{10pt}   
+  
+\newpage  
+  
+\thispagestyle{coverstyle}   
+\leavevmode\enlargethispage{2.5cm} 
+\noindent  
+\begin{spacing}{1.0}
+{\bfseries\zihao{3}\centering 第十九届“认证杯”数学中国 \\[0.2em]   
+数学建模网络挑战赛\par}   
+\vspace{6pt}   
+{\bfseries\zihao{3}\centering 承\quad 诺\quad 书\par}   
+\end{spacing}
+\vspace{15pt}   
+  
+{
+\zihao{-4}\linespread{1.625}\selectfont
+\setlength{\parskip}{0.8em} 
+  
+我们仔细阅读了第十九届“认证杯”数学中国数学建模网络挑战赛的竞赛规则。  
+  
+我们完全明白，在竞赛开始后参赛队员不能以任何方式（包括电话、电子邮件、网上咨询等）与队外的任何人（包括指导教师）研究、讨论与赛题有关的问题。  
+  
+我们知道，抄袭别人的成果是违反竞赛规则的, 如果引用别人的成果或其他公开的资料（包括网上查到的资料），必须按照规定的参考文献的表述方式在正文引用处和参考文献中明确列出。  
+  
+我们郑重承诺，严格遵守竞赛规则，以保证竞赛的公正、公平性。如有违反竞赛规则的行为，我们接受相应处理结果。  
+  
+我们允许数学中国网站(www.madio.net)公布论文，以供网友之间学习交流，数学中国网站以非商业目的的论文交流不需要提前取得我们的同意。\par
+  
+\setlength{\parskip}{0pt} 
+
+\noindent\hspace*{2em}\textbf{我们的参赛队号为：}\par
+\vspace{0.3em}
+
+\noindent\hspace*{2em}\textbf{参赛队员  (签名) ：}\par
+\vspace{0.3em}
+
+\noindent\hspace*{4em}队员1：\par
+\vspace{1.2cm} 
+
+\noindent\hspace*{4em}队员2：\par
+\vspace{1.2cm} 
+
+\noindent\hspace*{4em}队员3：\par
+\vspace{1.2cm} 
+
+\noindent\hspace*{2em}\textbf{参赛队教练员 (签名)：}\par
+\vspace{1.2cm} 
+
+\noindent\hspace*{2em}\textbf{参赛队伍组别（例如本科组）：}\par
+}
+\newpage  
+  
+\thispagestyle{coverstyle}   
+\noindent  
+\begin{spacing}{1.0}
+{\bfseries\zihao{3}\centering 第十九届“认证杯”数学中国 \\[0.2em]   
+数学建模网络挑战赛\par}   
+\vspace{8pt}   
+{\bfseries\zihao{3}\centering 编\quad 号\quad 专\quad 用\quad 页\par}   
+\end{spacing}
+\vspace{25pt}   
+  
+\noindent \zihao{-4} 参赛队伍的参赛队号：（请各个参赛队提前填写好）：   
+  
+\vspace{3.0cm}   
+  
+\noindent \zihao{-4} 竞赛统一编号（由竞赛组委会送至评委团前编号）：   
+  
+\vspace{10\baselineskip}   
+  
+\noindent\rule{\textwidth}{0.4pt}  
+  
+\vspace{5\baselineskip}   
+  
+\noindent \zihao{-4} 竞赛评阅编号（由竞赛评委团评阅前进行编号）：     
+\newpage  
+  
+\thispagestyle{coverstyle}   
+\noindent  
+\begin{spacing}{1.5}
+{\zihao{2}\songti\bfseries\centering 2026年第十九届“认证杯”数学中国 \\[0.2em]   
+数学建模网络挑战赛第二阶段论文\par}   
+\end{spacing}
+\vspace{30pt}   
+  
+\begin{spacing}{1.5}
+\noindent \textbf{\heiti\zihao{3} 题\quad 目}\underline{\hspace{11.5cm}} 
+
+\vspace{0.8cm}
+
+\noindent \textbf{\heiti\zihao{4} 关\ 键\ 词}\underline{\hspace{11.5cm}}
+
+\vspace{1.0cm}
+
+\begin{center}  
+    \textbf{\heiti\zihao{3} 摘\quad 要：}  
+\end{center} 
+\end{spacing}
+
+\vfill   
+  
+\noindent
+\begin{minipage}[b]{0.5\textwidth}
+    \zihao{-4}
+    \setlength{\baselineskip}{24pt}  
+    \textbf{参赛队号:}\underline{\makebox[4.5cm]{}} \\
+    \textbf{所选题目:}\underline{\makebox[2.5cm]{}}\ \textbf{题}
+\end{minipage}%
+\begin{minipage}[b]{0.5\textwidth}
+    \hfill
+    \setlength{\fboxrule}{0.8pt} 
+    \setlength{\fboxsep}{6pt}
+    \fbox{
+        \parbox[c][1.6cm][c]{5.0cm}{
+             \centering
+             \lishu\bfseries\zihao{-4} 参赛密码 \underline{\makebox[1.85cm]{}} \\[0.15cm]
+             \lishu\bfseries\zihao{-4} （由组委会填写）
+        }
+    }
+\end{minipage}
+\newpage  
+  
+\thispagestyle{coverstyle}   
+\noindent  
+\begin{spacing}{1.0}
+{\bfseries\heiti\zihao{3}\centering 英文摘要（选填）\par}   
+\vspace{12pt}   
+\begin{center}   
+    \songti\zihao{5}\color{red} （此摘要非论文必须部分，选填可加分，加分不超过论文总分的5\%）     
+\end{center}   
+\end{spacing}
+  
+\end{document}
